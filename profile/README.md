@@ -18,7 +18,7 @@ segments, and refuses what the syntax forbids.
 The complete SpellBlock renderer for Django: renders markdown with SpellBlocks
 to HTML, and lets you build your own blocks as Django templates.
 
-Documentation for both: https://spellbook.stormsites.ca
+Documentation for both: https://django-spellbook.org
 
 ### [storm-pulse](https://github.com/Storm-Developments-Ca/storm-pulse)
 
